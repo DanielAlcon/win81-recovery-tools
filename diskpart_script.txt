@@ -1,0 +1,7 @@
+list disk
+select disk 0
+shrink desired=10000
+create partition primary
+format fs=ntfs quick label="Recovery"
+assign letter=R
+exit

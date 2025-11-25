@@ -1,0 +1,21 @@
+# Windows image files
+*.wim
+
+# Backup files
+*.bak
+*.backup
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+~*
+
+# System files
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Recovery images
+*.swm
